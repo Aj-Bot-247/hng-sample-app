@@ -1,0 +1,12 @@
+{
+  "name": "hng-sample-app",
+  "version": "1.0.0",
+  "description": "A simple Node.js app for HNG Stage 1 deployment task.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
